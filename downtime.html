@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maintenance and downtime pages — Beatriz Ramalheira</title>
+    <meta
+      name="description"
+      content="Case study: BDS maintenance and downtime templates for Mercedes-Benz logged-in experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header shell case-page__header">
+      <nav class="site-nav" aria-label="Main">
+        <a class="brand" href="../index.html">Beatriz Ramalheira</a>
+        <ul class="links">
+          <li><a href="../index.html#work">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="shell case-hero case-page case-page--downtime">
+      <div class="chips-stack case-page__chips">
+        <div class="chips">
+          <span class="chip">Mercedes-Benz.io</span>
+          <span class="chip">Maintenance and downtime UI</span>
+          <span class="chip">BDS templates</span>
+        </div>
+        <div class="chips">
+          <span class="chip">Scenario mapping</span>
+          <span class="chip">Benchmarking</span>
+          <span class="chip">Synthetic Users testing</span>
+        </div>
+      </div>
+
+      <div class="case-split">
+        <div class="case-split__text">
+          <section class="case-section">
+            <h2 class="h2">Overview</h2>
+            <p>
+              When Mercedes-Benz’s logged-in area is down, limited, or read-only, users
+              still need to trust the product. Before this work, maintenance was mostly
+              email; other situations often appeared as generic errors with no clear
+              impact, timing, or next steps.
+            </p>
+            <p>
+              I designed in-product UI for each maintenance scenario so users always
+              understand what is happening, how it affects them, and what to do next, in
+              a calm, on-brand tone.
+            </p>
+            <p>
+              Deliverable: reusable BDS-based templates per scenario, with bracketed
+              placeholders for copy, dates, and affected features so squads can ship
+              without reinventing layouts.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="h2">Problem</h2>
+            <p>
+              There was no in-product UI for maintenance. Scheduled work relied on email;
+              unexpected downtime surfaced as generic errors with no explanation or
+              guidance.
+            </p>
+            <p>
+              That drove confusion, repeat attempts, and support load. The logged-in area
+              needed one clear pattern for four situations:
+            </p>
+            <ul>
+              <li>Scheduled maintenance — planned downtime</li>
+              <li>Unexpected outage — unplanned, fully unavailable</li>
+              <li>Partially degraded — some features unavailable or slower</li>
+              <li>Read-only mode — view only, no edits</li>
+            </ul>
+          </section>
+
+          <section class="case-section">
+            <h2 class="h2">Process</h2>
+            <ol class="case-ol">
+              <li>
+                Research — Benchmarked how other platforms handle maintenance and
+                outages; captured UX patterns for status and error pages.
+              </li>
+              <li>
+                Scenario mapping — Defined what users need in each case (what happened,
+                impact, duration, what still works). Paired with dev on constraints and
+                must-haves.
+              </li>
+              <li>
+                Design &amp; content — Wireframes on existing BDS components; messaging
+                aligned to brand voice; internal AI used to stress-test copy
+                (human-reviewed).
+              </li>
+              <li>
+                Validation — Synthetic Users on wireframes with UX research support;
+                iterated hierarchy and clarity.
+              </li>
+              <li>
+                Handoff — Reusable templates with bracketed fields for squad-specific
+                details.
+              </li>
+            </ol>
+          </section>
+
+          <section class="case-section">
+            <h2 class="h2">Research</h2>
+            <p>
+              I benchmarked consumer and B2B products on maintenance, outage, and
+              read-only states, then mapped those patterns to Mercedes-Benz’s four
+              scenarios.
+            </p>
+            <p>What good maintenance UI does:</p>
+            <ul>
+              <li>Explains what happened and how long (or that timing is unknown)</li>
+              <li>Separates severity (full outage vs partial vs read-only)</li>
+              <li>Keeps brand tone — informative, not alarming</li>
+              <li>Offers a next step (status, support, or what still works)</li>
+              <li>Uses consistent layout so users recognize the pattern</li>
+            </ul>
+            <p class="case-subhead case-subhead--lead">Scenario mapping</p>
+            <p class="case-subhead">Scheduled maintenance</p>
+            <ul>
+              <li>Need: start/end and reason.</li>
+              <li>Approach: neutral, informative; show expected return time.</li>
+            </ul>
+            <p class="case-subhead">Unexpected outage</p>
+            <ul>
+              <li>Need: team is aware and working on it.</li>
+              <li>Approach: reassuring; status + path to help.</li>
+            </ul>
+            <p class="case-subhead">Partially degraded</p>
+            <ul>
+              <li>Need: what’s affected and what still works.</li>
+              <li>
+                Approach: non-blocking; users can continue elsewhere in the product.
+              </li>
+            </ul>
+            <p class="case-subhead">Read-only mode</p>
+            <ul>
+              <li>Need: view-only limits and duration.</li>
+              <li>Approach: clear limits; disabled actions explained.</li>
+            </ul>
+          </section>
+
+          <div class="case-outcome">
+            <section class="case-section">
+              <h2 class="h2">Final Result</h2>
+              <p>Templates for each scenario that:</p>
+              <ul>
+                <li>Share a consistent, recognizable layout and severity cues</li>
+                <li>Explain what happened, impact, and what to do next</li>
+                <li>Cut confusion and support during downtime</li>
+                <li>Scale as new cases appear, via bracketed fields teams can fill in</li>
+              </ul>
+            </section>
+
+            <section class="case-section case-conclusion">
+              <h2 class="h2">Conclusion</h2>
+              <p><strong>Key learnings</strong></p>
+              <ul>
+                <li>Dev from the start — Constraints shaped what we could promise in UI.</li>
+                <li>
+                  Design system first — Reusing BDS kept build cost down and visuals
+                  aligned.
+                </li>
+                <li>
+                  Synthetic Users + research — Fast checks on clarity and hierarchy before
+                  handoff.
+                </li>
+                <li>
+                  AI with guardrails — Internal AI helped refine copy; brand voice stayed
+                  human-owned.
+                </li>
+                <li>
+                  Templates over one-offs — Bracketed content turned four scenarios into a
+                  scalable system.
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <div class="case-split__media" aria-label="Case study visuals">
+          <figure class="case-figure">
+            <figcaption class="case-figure__caption">Benchmark</figcaption>
+            <div class="case-media-stack">
+              <img
+                src="../assets/images/cases/downtime-benchmark-01.png"
+                alt="Benchmark: Clubhouse maintenance page"
+                width="2224"
+                height="1296"
+                loading="lazy"
+              />
+              <img
+                src="../assets/images/cases/downtime-benchmark-02.png"
+                alt="Benchmark: Notion in-app maintenance screen"
+                width="2224"
+                height="701"
+                loading="lazy"
+              />
+              <img
+                src="../assets/images/cases/downtime-benchmark-03.png"
+                alt="Benchmark: Dropbox service outage state"
+                width="2224"
+                height="1521"
+                loading="lazy"
+              />
+              <img
+                src="../assets/images/cases/downtime-benchmark-04.png"
+                alt="Benchmark: Slack scheduled maintenance messaging"
+                width="2224"
+                height="1089"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+
+          <figure class="case-figure">
+            <figcaption class="case-figure__caption">
+              Fully unavailable (Scheduled maintenance and Unexpected outage)
+            </figcaption>
+            <img
+              src="../assets/images/cases/downtime-fully-unavailable.png"
+              alt="My Mercedes-Benz templates for scheduled maintenance and unexpected outage"
+              width="2224"
+              height="1250"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="case-figure case-figure--video">
+            <figcaption class="case-figure__caption">
+              Partially degraded — scroll through degraded layouts
+            </figcaption>
+            <div class="case-video-wrap">
+              <video
+                class="case-video"
+                width="2224"
+                height="1250"
+                muted
+                loop
+                playsinline
+                autoplay
+                controls
+                preload="metadata"
+              >
+                <source
+                  src="../assets/videos/downtime-partial-demo.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </figure>
+
+          <figure class="case-figure case-figure--video">
+            <figcaption class="case-figure__caption">Read-only mode</figcaption>
+            <div class="case-video-wrap">
+              <video
+                class="case-video"
+                width="2878"
+                height="1846"
+                muted
+                loop
+                playsinline
+                autoplay
+                controls
+                preload="metadata"
+              >
+                <source
+                  src="../assets/videos/downtime-readonly-demo.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </figure>
+        </div>
+      </div>
+
+      <p class="case-back"><a href="../index.html#work">← Back to projects</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="tagline">Engineer trained, Design driven</span>
+        <div class="footer-contacts">
+          <a href="mailto:beatriz501@icloud.com" aria-label="Email">
+            <img src="../assets/icons/email.svg" alt="" width="14" height="11" />
+          </a>
+          <a href="tel:+351969285947" aria-label="Phone">
+            <img src="../assets/icons/phone.svg" alt="" width="14" height="14" />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/beatriz-ramalheira-lemos-93809626a/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="../assets/icons/linkedin.svg" alt="" width="14" height="14" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

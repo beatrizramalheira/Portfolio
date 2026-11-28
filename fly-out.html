@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>B2B flyout menu redesign — Beatriz Ramalheira</title>
+    <meta
+      name="description"
+      content="Case study: B2B user menu flyout redesign for Mercedes-Benz logged-in onboarding."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header shell case-page__header">
+      <nav class="site-nav" aria-label="Main">
+        <a class="brand" href="../index.html">Beatriz Ramalheira</a>
+        <ul class="links">
+          <li><a href="../index.html#work">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="shell case-hero case-page case-page--flyout">
+      <div class="chips-stack case-page__chips">
+        <div class="chips">
+          <span class="chip">Mercedes-Benz.io</span>
+          <span class="chip">Onboarding</span>
+          <span class="chip">B2B User menu</span>
+        </div>
+        <div class="chips">
+          <span class="chip">Benchmarking</span>
+          <span class="chip">Information Architecture</span>
+          <span class="chip">Heuristic Evaluation</span>
+        </div>
+      </div>
+
+      <div class="case-split">
+        <div class="case-split__text">
+          <section class="case-section">
+            <h2 class="h2">Overview</h2>
+            <p>
+              Business users without an associated company were confronted with a menu
+              full of locked features, creating confusion and preventing meaningful
+              progression into the business experience.
+            </p>
+            <p>
+              I redesigned the menu to transform a blocked state into a guided
+              onboarding experience that clearly communicated value and encouraged
+              business profile creation.
+            </p>
+            <p class="case-blank" aria-hidden="true"></p>
+            <p>
+              Deliverable: redesigned B2B user flyout (desktop + mobile), decision
+              documentation, and patterns engineering can reuse.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="h2">Problem</h2>
+            <p>
+              Users who chose a Business profile without an associated company hit a
+              dead end
+            </p>
+            <p class="case-blank" aria-hidden="true"></p>
+            <p>When they opened the flyout:</p>
+              <ul>
+                <li>
+                  Most items were disabled, with multiple lock icons and little
+                  explanation
+                </li>
+                <li>Business Access Setup was hard to see</li>
+                <li>Placeholder identity (“No Name”) weakened trust</li>
+              </ul>
+              <p>
+                <strong>Business risk:</strong> Users showed business intent but met
+                restrictions first — increasing onboarding friction, confusion, and
+                drop-off.
+              </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="h2">Process</h2>
+            <ol class="case-ol case-ol--spaced">
+                <li>
+                  <strong>Discover:</strong> Benchmark onboarding and locked-state
+                  patterns across OneWeb and B2B; map drop-off and entry points to
+                  Business Access Setup.
+                </li>
+                <li>
+                  <strong>Define:</strong> Restructure the menu around onboarding, not
+                  restriction (IA + content).
+                </li>
+                <li>
+                  <strong>Design:</strong> Desktop and mobile flyout focused on state,
+                  value, and primary CTA.
+                </li>
+                <li>
+                  <strong>Deliver:</strong> Final UI, decision rationale, and reusable
+                  patterns for design and engineering.
+                </li>
+            </ol>
+          </section>
+
+          <div class="case-steps">
+            <section class="case-section">
+              <h2 class="case-step-title">
+                <span class="case-step-n">1.</span> Discover
+              </h2>
+              <p>I needed to see where users stalled before changing the UI.</p>
+              <p class="case-subhead">Activities</p>
+              <ul>
+                <li>Benchmark onboarding and empty-state patterns</li>
+                <li>Review OneWeb ecosystem patterns</li>
+                <li>Map drop-off risks</li>
+                <li>Trace entry points to Business Access Setup</li>
+              </ul>
+              <p class="case-subhead">Key findings</p>
+              <ol class="case-ol">
+                <li>Locked menus create cognitive overload.</li>
+                <li>Users need guidance, not restriction.</li>
+                <li>Benefits must appear before setup asks.</li>
+                <li>A clear next action reduces uncertainty.</li>
+              </ol>
+            </section>
+
+            <section class="case-section">
+              <h2 class="case-step-title">
+                <span class="case-step-n">2.</span> Define
+              </h2>
+              <p>I explored how the menu could support users without a company profile.</p>
+              <p class="case-subhead">Challenge → Exploration</p>
+              <p class="case-blank" aria-hidden="true"></p>
+              <ul>
+                <li>
+                  Locked items made the menu feel like a dead end.<br />
+                  Explored visible-but-disabled vs hidden vs onboarding-only content.
+                </li>
+                <li>
+                  The menu led with restrictions, not next steps.<br />
+                  Reframed IA around the next meaningful action.
+                </li>
+                <li>
+                  “No Name” and weak identity hurt trust.<br />
+                  Tested clearer account/profile context vs generic placeholders.
+                </li>
+                <li>
+                  Business Access Setup was hard to find.<br />
+                  Tried CTA placement, copy, and hierarchy to surface setup.
+                </li>
+                <li>
+                  Little sense of why business setup matters.<br />
+                  Brought value messaging into the menu, not only locked rows.
+                </li>
+              </ul>
+              <p>
+                <strong>Information Architecture:</strong> Explored multiple content
+                hierarchies to balance onboarding guidance, business value
+                communication, and navigation. The final structure prioritized benefit
+                messaging and profile activation before exposing restricted
+                functionality.
+              </p>
+              <p class="case-subhead">Salutation vs. No Salutation</p>
+              <p>
+                Explored whether a personalized greeting would create a more welcoming
+                experience. While the salutation added a human touch, it competed with
+                the primary message, consumed valuable space, and did not contribute to
+                the user&apos;s goal. The final direction prioritized a clear,
+                action-oriented message that strengthened the CTA hierarchy and reduced
+                cognitive load.
+              </p>
+              <p class="case-subhead">Disabled vs. Hidden features</p>
+              <p>
+                Explored whether unavailable features should be hidden or displayed in a
+                disabled state. Disabled items were selected to improve discoverability
+                and help users understand what functionality becomes available after
+                completing profile setup.
+              </p>
+            </section>
+
+            <section class="case-section">
+              <h2 class="case-step-title">
+                <span class="case-step-n">3.</span> Design
+              </h2>
+              <p>
+                The redesign focused on transforming a restriction-heavy experience into a
+                guided onboarding journey. Each design decision was informed by usability
+                principles, ensuring that users could understand their current state,
+                discover available actions, and progress toward business profile
+                activation with minimal friction.
+              </p>
+              <p class="case-subhead">Design approach</p>
+              <p class="case-blank" aria-hidden="true"></p>
+              <p>
+                The flyout moved from restriction-first to setup-first: context, a clear
+                next step, and a preview of what unlocks after Business Access Setup.
+              </p>
+              <p class="case-subhead">Decisions</p>
+              <ul>
+                <li>
+                  Value-led onboarding, not a warning card — context before restrictions.
+                </li>
+                <li>
+                  Primary CTA for Business Access Setup — next step visible at a glance.
+                </li>
+                <li>
+                  Locked items de-emphasized but kept in the menu — preview without noise.
+                </li>
+                <li>Tooltips and supportive copy — why it’s locked and how to unlock.</li>
+                <li>Onboarding-first hierarchy — setup before navigation.</li>
+                <li>
+                  Clear account details, not generic placeholders — less ambiguity, more
+                  trust.
+                </li>
+              </ul>
+              <p class="case-subhead">Principles</p>
+              <ul>
+                <li>
+                  System status: User knows they’re on Business profile without a
+                  company.
+                </li>
+                <li>Recognition over recall: Next step visible in the menu.</li>
+                <li>
+                  Progressive disclosure: Future features visible; attention on setup.
+                </li>
+                <li>Minimalism: Less lock noise; clearer CTA hierarchy.</li>
+              </ul>
+            </section>
+
+            <section class="case-section">
+              <h2 class="case-step-title">
+                <span class="case-step-n">4.</span> Deliver
+              </h2>
+              <p>
+                The flyout went from a lock-heavy dead end to a guided onboarding step.
+                Instead of “Hello, No Name” and a wall of padlocks, the experience
+                foregrounds context, value, and a clear path to Business Access Setup.
+              </p>
+              <p>
+                The salutation was removed in favor of an action-oriented headline: less
+                noise, stronger CTA hierarchy, more room for what matters. Unavailable
+                features stay visible but disabled so users see what unlocks after setup,
+                not only what they’re missing.
+              </p>
+            </section>
+          </div>
+
+          <section class="case-section case-conclusion">
+            <h2 class="h2">Conclusion</h2>
+            <p class="case-subhead">Key improvements</p>
+            <ul>
+              <li>Onboarding-first title (no placeholder / greeting)</li>
+              <li>Clearer hierarchy and less visual noise</li>
+              <li>Prominent primary CTA for business profile setup</li>
+              <li>Disabled (not hidden) items for discoverability and future value</li>
+              <li>Guidance on why features are locked</li>
+              <li>Patterns that scale for design and engineering</li>
+            </ul>
+            <p><strong>Impact</strong></p>
+            <p>
+              Users understand why features are locked and what unlocks next; teams get
+              patterns that scale across desktop and mobile.
+            </p>
+            <p class="case-subhead">Key learnings</p>
+            <ul>
+              <li>IA is behavior — Progression beat reordering menu rows.</li>
+              <li>
+                Small decisions compound — Visible-but-disabled, no placeholder greeting,
+                stronger CTA hierarchy.
+              </li>
+              <li>
+                Data + heuristics — Analytics showed friction; principles kept solutions
+                grounded.
+              </li>
+              <li>
+                Cross-functional delivery — PO, engineering, and UX aligned feasibility
+                with user needs.
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="case-split__media" aria-label="Case study visuals">
+          <figure class="case-figure">
+            <img
+              src="../assets/images/cases/flyout-status-quo.png"
+              alt="Status quo — original B2B flyout with locked menu items"
+              width="1856"
+              height="5236"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="case-figure">
+            <img
+              src="../assets/images/cases/flyout-analytics.png"
+              alt="Product Analytics — Amplitude funnel showing drop-off on the home page"
+              width="2232"
+              height="1231"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="case-figure">
+            <img
+              src="../assets/images/cases/flyout-ia-wireframes.png"
+              alt="Information architecture — wireframe explorations for flyout hierarchy"
+              width="2224"
+              height="1756"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="case-figure">
+            <img
+              src="../assets/images/cases/flyout-explorations.png"
+              alt="Design explorations — salutation vs. no salutation and disabled vs. hidden features"
+              width="2224"
+              height="4384"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="case-figure">
+            <img
+              src="../assets/images/cases/flyout-final-result.png"
+              alt="Final Result — mobile and desktop flyout onboarding designs"
+              width="2224"
+              height="5836"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+
+      <p class="case-back"><a href="../index.html#work">← Back to projects</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="tagline">Engineer trained, Design driven</span>
+        <div class="footer-contacts">
+          <a href="mailto:beatriz501@icloud.com" aria-label="Email">
+            <img src="../assets/icons/email.svg" alt="" width="14" height="11" />
+          </a>
+          <a href="tel:+351969285947" aria-label="Phone">
+            <img src="../assets/icons/phone.svg" alt="" width="14" height="14" />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/beatriz-ramalheira-lemos-93809626a/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="../assets/icons/linkedin.svg" alt="" width="14" height="14" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
