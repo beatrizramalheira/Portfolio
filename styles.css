@@ -1,0 +1,1263 @@
+/* Design tokens — Figma desktop (fluid above 1440px) */
+:root {
+  --design-ref: 1440px;
+  --leaf-left-x: -320px;
+  --leaf-left-y: 580px;
+  --leaf-left-w: 420px;
+  --leaf-left-h: 444px;
+  --leaf-right-x: 980px;
+  --leaf-right-y: 500px;
+  --leaf-right-w: 480px;
+  --leaf-right-h: 463.57px;
+  --leaf-right-svg-h: 380px;
+  --hero-frame-h: 866px;
+  --gutter: clamp(24px, 8.89vw, 128px);
+  --col-gap: clamp(48px, 8.89vw, 128px);
+  --text-col: 500px;
+  --section-gap: clamp(40px, 4.44vw, 64px);
+  --block-gap: 48px;
+  --hero-stack-gap: clamp(80px, 17.8vw, 256px);
+  --forest: #79815d;
+  --stone-100: #f7f6f2;
+  --surface-bg: #f2efe8;
+  --stone-300: #d2cfc5;
+  --stone-500: #6b6860;
+  --stone-700: #4d4330;
+  --stone-900: #332612;
+  --bg: var(--stone-100);
+  --content-max: 1184px;
+  --case-step-gap: 48px;
+  --case-section-inner-gap: 32px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--stone-700);
+  background: var(--surface-bg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.shell {
+  width: 100%;
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+/* Header — Figma Header instance */
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.site-nav .brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: #524f4a;
+  text-decoration: none;
+}
+
+.site-nav .links {
+  display: flex;
+  gap: 29px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+}
+
+.site-nav .links a {
+  text-decoration: none;
+  color: var(--stone-700);
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.site-nav .links a:hover {
+  color: var(--forest);
+}
+
+/* Hero */
+.hero-home {
+  position: relative;
+  width: 100%;
+  min-height: var(--hero-frame-h);
+  overflow-x: clip;
+  overflow-y: visible;
+  background: var(--surface-bg);
+}
+
+/* Figma Home Page frame 1440×866 — leaf coords relative to frame (0,0) */
+.hero-home__artboard {
+  position: absolute;
+  top: 0;
+  left: max(0px, calc((100% - var(--design-ref)) / 2));
+  z-index: 0;
+  width: min(100%, var(--design-ref));
+  height: var(--hero-frame-h);
+  pointer-events: none;
+}
+
+.hero-home__page {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--hero-stack-gap);
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+.hero-home img.hero-leaf {
+  max-width: none;
+}
+
+.hero-leaf {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  opacity: 0.22;
+}
+
+.hero-leaf--left {
+  left: var(--leaf-left-x);
+  top: var(--leaf-left-y);
+  width: var(--leaf-left-w);
+  height: var(--leaf-left-h);
+}
+
+.hero-leaf--right {
+  left: var(--leaf-right-x);
+  top: var(--leaf-right-y);
+  width: var(--leaf-right-w);
+  height: var(--leaf-right-svg-h);
+  object-fit: fill;
+  object-position: top left;
+}
+
+.hero-home__page .site-header {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-intro,
+.hero-chips {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: min(1064px, 100%);
+}
+
+.hero-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: min(1064px, 100%);
+}
+
+.h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: normal;
+  color: var(--stone-700);
+  margin: 0;
+}
+
+.hero-intro .lead {
+  font-size: 18px;
+  margin: 0;
+  max-width: none;
+}
+
+.hero-chips {
+  padding: 0;
+}
+
+/* Chips — Figma: 34px height, 10px padding, 16px type, 16px row gap */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.chips-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-sizing: border-box;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--stone-900);
+  border-radius: 20px;
+  background: var(--stone-300);
+  font-family: "Nunito", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--stone-900);
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.chip img,
+.chip svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Sections */
+.section-work {
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+.h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: var(--forest);
+  margin: 0 0 32px;
+}
+
+/* Project cards */
+.project-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  flex: 0 0 var(--text-col);
+  width: var(--text-col);
+  max-width: var(--text-col);
+}
+
+.project-card--flyout .project-card__body {
+  min-height: 356px;
+}
+
+.project-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+/* CTAs frame: skills grouped with 32px between rows (Figma 377:26575) */
+.project-card__skills {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  width: 100%;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: row;
+  gap: var(--col-gap);
+  align-items: center;
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.project-card .project-card__chip-row.chips {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  margin: 0;
+}
+
+.project-card:last-child {
+  margin-bottom: 0;
+}
+
+.project-card h3 {
+  font-family: "Nunito", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--forest);
+  margin: 0;
+}
+
+.project-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.project-card .blurb {
+  margin: 0;
+  max-width: var(--text-col);
+}
+
+.project-card .media {
+  display: block;
+  text-decoration: none;
+  flex: 1 1 556px;
+  min-width: min(100%, 280px);
+  max-width: none;
+  aspect-ratio: 556 / 417;
+  border: 0.5px solid var(--stone-300);
+  border-radius: 24px;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.project-card .media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+  transition: transform 0.45s cubic-bezier(0.25, 0.1, 0.25, 1);
+  transform: scale(1);
+}
+
+.project-card .media:hover,
+.project-card .media:focus-visible {
+  transform: translateY(-6px);
+  border-color: var(--stone-500);
+  box-shadow: 0 18px 44px rgba(51, 38, 18, 0.11);
+}
+
+.project-card .media:hover img,
+.project-card .media:focus-visible img {
+  transform: scale(1.035);
+}
+
+/* Home — project cards enter view once (enabled via .js-home-motion on <html>) */
+html.js-home-motion .project-card {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
+}
+
+html.js-home-motion .project-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html.js-home-motion .project-card.is-visible:nth-child(2) {
+  transition-delay: 0.08s;
+}
+
+html.js-home-motion .project-card.is-visible:nth-child(3) {
+  transition-delay: 0.16s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card .media,
+  .project-card .media img {
+    transition: none;
+  }
+
+  .project-card .media:hover,
+  .project-card .media:focus-visible {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .project-card .media:hover img,
+  .project-card .media:focus-visible img {
+    transform: none;
+  }
+
+  html.js-home-motion .project-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Figma row: 500px copy + 128 gap + 556×417 thumb — chip rows align to image height */
+@media (min-width: 1101px) {
+  .project-card .media {
+    flex: 0 0 556px;
+    width: 556px;
+    height: 417px;
+    aspect-ratio: auto;
+    margin-inline-start: auto;
+  }
+}
+
+/* Contact */
+.section-contact {
+  padding: var(--section-gap) 0 var(--section-gap);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.contact-form-wrap {
+  width: 100%;
+  max-width: min(610px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.contact-form-wrap .h3-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: var(--forest);
+  text-align: center;
+  margin: 0;
+}
+
+.contact-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.field label {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 0;
+  line-height: 41px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--stone-700);
+  border: 1px solid var(--stone-300);
+  border-radius: 8px;
+  padding-block: 10px;
+  padding-inline: 16px;
+  background: var(--surface-bg);
+  min-height: 44px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--stone-500);
+  font-weight: 600;
+}
+
+.field textarea {
+  min-height: 152px;
+  resize: vertical;
+  font-weight: 400;
+}
+
+.btn-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  height: 40px;
+  padding-inline: 24px;
+  padding-block: 0;
+  border: none;
+  border-radius: 6px;
+  background: var(--forest);
+  color: var(--stone-100);
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  filter: brightness(0.95);
+}
+
+/* Footer — Figma forest bar */
+.site-footer {
+  padding: 32px 0;
+  min-height: 84px;
+  font-size: 16px;
+  line-height: normal;
+  color: #fff;
+  background: var(--forest);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+}
+
+.site-footer .tagline {
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+}
+
+.footer-contacts {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.footer-contacts a {
+  display: flex;
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-contacts a:hover {
+  opacity: 0.75;
+}
+
+.footer-contacts img {
+  display: block;
+}
+
+/* Case / about (unchanged baseline) */
+.case-page__header {
+  padding-top: var(--section-gap);
+}
+
+.case-hero {
+  padding-top: 32px;
+}
+
+.case-section {
+  margin-bottom: var(--block-gap);
+  width: 100%;
+  max-width: none;
+}
+
+.case-banner img {
+  width: 100%;
+  height: auto;
+}
+
+.case-section .h2 {
+  margin-bottom: 32px;
+}
+
+.case-lead {
+  margin: 0 0 24px;
+}
+
+.case-h3 {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--forest);
+  margin: 24px 0 16px;
+}
+
+.case-h3:first-of-type {
+  margin-top: 0;
+}
+
+.case-section ul {
+  margin: 0 0 16px;
+  padding-left: 1.25rem;
+}
+
+.case-section li {
+  margin-bottom: 8px;
+}
+
+.case-section li:last-child {
+  margin-bottom: 0;
+}
+
+.case-banner {
+  margin: var(--section-gap) 0;
+}
+
+/* About page — Figma 308:25039 */
+.about-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--section-gap);
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+/* Same horizontal column as Figma Content (1184) — centered when viewport is wider */
+.about-page > * {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+}
+
+.about-page__header {
+  padding-top: 0;
+}
+
+.about-hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  width: 100%;
+}
+
+.about-page__title {
+  margin: 0;
+  text-align: left;
+  width: 100%;
+}
+
+/* About hero — Figma 433:8417: row1 profile|bio, row2 moodboard|inspiration */
+.about-main {
+  display: grid;
+  grid-template-columns: minmax(0, 407px) minmax(0, 1fr);
+  column-gap: clamp(32px, 4.44vw, 64px);
+  row-gap: clamp(32px, 4.44vw, 64px);
+  align-items: start;
+}
+
+.about-main__profile {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 407px;
+}
+
+.about-main__photo {
+  width: 316px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 316 / 353;
+  object-fit: cover;
+  object-position: center 19%;
+  border-radius: 30px;
+  display: block;
+}
+
+.about-main__links {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 42px;
+  width: 100%;
+}
+
+.about-link {
+  font-size: 18px;
+  color: var(--stone-500);
+  text-decoration: underline;
+  text-underline-position: from-font;
+}
+
+.about-link:hover {
+  color: var(--stone-700);
+}
+
+.btn-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--forest);
+  color: var(--stone-300);
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn-cv img {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.about-main__mood {
+  grid-column: 1;
+  grid-row: 2;
+  width: 100%;
+  max-width: 407px;
+  height: auto;
+  aspect-ratio: 3853 / 4096;
+  object-fit: cover;
+  display: block;
+}
+
+.about-main__bio {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  min-height: 382px;
+  justify-content: center;
+}
+
+.about-main__tagline {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: normal;
+  color: var(--forest);
+}
+
+.about-main__body p {
+  margin: 0 0 1em;
+}
+
+.about-main__body p:last-child {
+  margin-bottom: 0;
+}
+
+.about-main__inspiration {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 715px;
+  min-width: 0;
+}
+
+.about-main__inspiration-title {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: normal;
+  color: var(--forest);
+  text-align: left;
+}
+
+.about-main__inspiration-body {
+  width: 100%;
+  max-width: 620px;
+}
+
+.about-main__inspiration-body p {
+  margin: 0 0 1em;
+}
+
+.about-main__inspiration-body p:last-child {
+  margin-bottom: 0;
+}
+
+.about-section-title {
+  margin: 0 0 16px;
+  font-family: "Nunito", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--forest);
+  text-align: left;
+  width: 100%;
+}
+
+.about-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.about-skills__row {
+  margin: 0;
+}
+
+.about-language {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-contact.section-contact {
+  padding: 0;
+  width: 100%;
+}
+
+.case-hero .chips-stack {
+  margin-bottom: var(--section-gap);
+}
+
+/* Case study — two-column (CTAs, Figma 177:1344) */
+.case-page {
+  padding-bottom: var(--section-gap);
+}
+
+.case-page.case-hero {
+  padding-top: 0;
+}
+
+.case-page .case-page__chips {
+  margin-top: var(--section-gap);
+}
+
+.case-page__chips {
+  max-width: var(--content-max);
+}
+
+.case-split {
+  display: grid;
+  grid-template-columns: minmax(0, var(--text-col)) minmax(0, 556px);
+  column-gap: var(--col-gap);
+  row-gap: var(--section-gap);
+  align-items: start;
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+}
+
+.case-split__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  width: 100%;
+  max-width: var(--text-col);
+  min-width: 0;
+}
+
+.case-split__text .case-section,
+.case-split__text .case-intro,
+.case-split__text .case-steps,
+.case-split__text .case-conclusion {
+  width: 100%;
+  max-width: 100%;
+}
+
+.case-split__text .case-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--case-section-inner-gap, 32px);
+}
+
+.case-split__text .case-section .h2,
+.case-split__text .case-section .case-step-title {
+  margin-bottom: 0;
+}
+
+.case-split__text .case-section > :last-child {
+  margin-bottom: 0;
+}
+
+.case-split__text p,
+.case-split__text ul,
+.case-split__text ol,
+.case-split__text .h2,
+.case-split__text .case-step-title {
+  width: 100%;
+  max-width: 100%;
+}
+
+.case-split__text p,
+.case-split__text li {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.case-split__text p {
+  margin: 0;
+}
+
+.case-split__text ul,
+.case-split__text ol {
+  margin: 0;
+  padding-left: 27px;
+}
+
+.case-split__text li {
+  margin: 0;
+}
+
+.case-intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+
+.case-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--case-step-gap, 48px);
+}
+
+.case-steps .case-section,
+.case-intro .case-section {
+  margin-bottom: 0;
+}
+
+/* Figma: 64px between text blocks — flex gap only (no stacked section margins) */
+.case-page .case-split__text > .case-section,
+.case-outcome > .case-section {
+  margin-bottom: 0;
+}
+
+.case-split__text .case-section ul,
+.case-split__text .case-section ol {
+  margin-bottom: 0;
+}
+
+.case-step-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 37px;
+  color: var(--forest);
+  margin: 0;
+}
+
+.case-step-n {
+  font-variant-numeric: tabular-nums;
+}
+
+.case-ol {
+  margin: 0;
+  padding-left: 27px;
+}
+
+.case-cta {
+  display: inline-flex;
+  width: fit-content;
+  margin: 0;
+  text-decoration: none;
+}
+
+.case-split__media {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  min-width: 0;
+}
+
+.case-figure {
+  margin: 0;
+}
+
+.case-figure__caption {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--forest);
+  margin-bottom: 16px;
+}
+
+.case-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.case-video-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.case-figure video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+}
+
+.case-split__text .case-conclusion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--case-section-inner-gap, 32px);
+}
+
+.case-split__text .case-conclusion p,
+.case-split__text .case-conclusion ul {
+  margin: 0;
+}
+
+.case-page .case-back {
+  margin: var(--section-gap) 0 0;
+  width: 100%;
+  max-width: var(--content-max);
+}
+
+.case-back a {
+  color: var(--stone-700);
+}
+
+.case-back a:hover {
+  color: var(--forest);
+}
+
+/* Downtime case (177:1358) — 16px title-to-body, 64px between sections */
+.case-page--downtime .case-split__text .case-section {
+  gap: 16px;
+}
+
+.case-page--downtime .case-split__text .case-conclusion {
+  gap: 16px;
+}
+
+.case-outcome {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  width: 100%;
+}
+
+.case-subhead {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: normal;
+  color: var(--stone-700);
+}
+
+.case-subhead--lead {
+  color: var(--forest);
+}
+
+.case-media-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.case-page--downtime .case-figure__caption {
+  font-size: 24px;
+  line-height: normal;
+}
+
+/* Fly-out case (177:1375) — 16px section inner gap, 48px process steps */
+.case-page--flyout .case-split__text .case-section {
+  gap: 16px;
+}
+
+.case-page--flyout .case-split__text .case-conclusion {
+  gap: 16px;
+}
+
+.case-page--flyout .case-figure__caption {
+  font-size: 24px;
+  line-height: normal;
+}
+
+.case-page--flyout .case-blank {
+  margin: 0;
+  min-height: 1em;
+}
+
+.case-page--flyout .case-ol--spaced li {
+  margin-bottom: 1.125rem;
+}
+
+.case-page--flyout .case-ol--spaced li:last-child {
+  margin-bottom: 0;
+}
+
+.case-figure--narrow img {
+  width: min(100%, 406px);
+  height: auto;
+}
+
+.case-list-detail {
+  display: block;
+}
+
+.case-media-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.case-media-row img {
+  display: block;
+  height: auto;
+  min-width: 0;
+}
+
+.case-media-row__narrow {
+  flex: 236 1 0;
+  width: 100%;
+}
+
+.case-media-row__wide {
+  flex: 304 1 0;
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .hero-leaf {
+    opacity: 0.18;
+  }
+
+  .project-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-card__body {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+  }
+
+  .project-card .project-card__chip-row.chips {
+    flex-wrap: wrap;
+  }
+
+  .about-main {
+    grid-template-columns: 1fr;
+  }
+
+  .about-main__profile,
+  .about-main__bio,
+  .about-main__mood,
+  .about-main__inspiration {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .about-hero {
+    gap: var(--section-gap);
+  }
+
+  .about-main__bio {
+    min-height: 0;
+    justify-content: flex-start;
+  }
+
+  .about-main__inspiration,
+  .about-main__inspiration-body {
+    max-width: none;
+  }
+
+  .about-main__mood {
+    width: 100%;
+    max-width: 407px;
+  }
+
+  .case-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-main__links {
+    flex-wrap: wrap;
+    row-gap: 16px;
+    column-gap: clamp(16px, 6vw, 42px);
+  }
+
+  .about-main__tagline,
+  .about-main__inspiration-title {
+    font-size: clamp(24px, 6vw, 30px);
+  }
+}
+
+@media (max-width: 1439px) {
+  .hero-home__artboard {
+    left: 50%;
+    width: var(--design-ref);
+    margin-left: calc(var(--design-ref) / -2);
+    transform: scale(calc(100vw / var(--design-ref)));
+    transform-origin: top center;
+  }
+}
+
+@media (max-width: 600px) {
+  .h1 {
+    font-size: clamp(32px, 8vw, 48px);
+  }
+
+  .h2 {
+    font-size: clamp(28px, 6vw, 36px);
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+  }
+
+  .about-main__links {
+    flex-wrap: wrap;
+  }
+
+  .site-nav .links {
+    gap: 16px;
+    font-size: 14px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
