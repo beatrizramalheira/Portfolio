@@ -639,13 +639,13 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 /* About page — Figma 308:25039 */
 .about-page {
   padding-top: 64px;
-  padding-bottom: 64px;
-  page-spacing: 64px;/* not a second top pad under the header */
+  padding-bottom: 64px;/* not a second top pad under the header */
 }
 
 .about-page > * {
   width: 100%;
   margin-inline: auto;
+  page-spacing: 64px
 }
 
 .about-page__header {
