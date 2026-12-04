@@ -63,9 +63,13 @@ a {
 
 .shell {
   width: 100%;
+  max-width: 1440px;
   margin: 0 auto;
-  padding-inline: var(--gutter);
-  max-width: var(--design-ref);
+  padding-top: 64px;
+  padding-bottom: 64px
+  padding-left: 128px;
+  padding-right: 128px;
+}
 }
 
 /* Header — Figma Header instance */
