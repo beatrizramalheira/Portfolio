@@ -823,6 +823,7 @@ padding-top: var(--section-gap)
   flex-direction: column;
   gap: 16px;
   width: 100%;
+  margin-top: 32px
 }
 
 .about-skills__row {
@@ -836,7 +837,7 @@ padding-top: var(--section-gap)
 }
 
 .about-contact.section-contact {
-  padding: 0;
+  padding: 64px;
   width: 100%;
 }
 
