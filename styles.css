@@ -28,6 +28,7 @@
   --case-step-gap: 48px;
   --case-section-inner-gap: 32px;
   --max-width: none;
+  --page-spacing: 64px;
 }
 
 *,
