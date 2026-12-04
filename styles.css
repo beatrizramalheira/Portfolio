@@ -666,7 +666,7 @@ padding-top: var(--section-gap)
   display: grid;
   grid-template-columns: minmax(0, 407px) minmax(0, 1fr);
   column-gap: clamp(32px, 4.44vw, 64px);
-  row-gap: clamp(32px, 4.44vw, 64px);
+  row-gap: 96px;
   align-items: start;
 }
 
