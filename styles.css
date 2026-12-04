@@ -646,7 +646,6 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 /* Same horizontal column as Figma Content (1184) — centered when viewport is wider */
 .about-page > * {
-  width: 100%;
   max-width: var(--content-max);
   margin-inline: auto;
 }
