@@ -642,7 +642,7 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 }
 
 .about-page > * {
-  max-width: var(--content-max);
+  width: 100%;
   margin-inline: auto;
 }
 
