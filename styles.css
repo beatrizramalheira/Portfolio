@@ -29,6 +29,9 @@
   --case-section-inner-gap: 32px;
   --max-width: none;
   --page-spacing: 64px;
+  --page-top: 64px;
+   --page-bottom: 64px;
+  --page-side: 128px;
 }
 
 *,
@@ -65,10 +68,9 @@ a {
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
-  padding-top: 64px;
-  padding-bottom: 64px
-  padding-left: 128px;
-  padding-right: 128px;
+  padding-top: var(--page-top);
+  padding-left: var(--page-side);
+  padding-right: var(--page-side);
 }
 }
 
