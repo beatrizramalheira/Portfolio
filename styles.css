@@ -646,6 +646,12 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 .about-page__header {
   padding-top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: left;
+  gap: 24px;
+  width: 100%;
+  flex-wrap: nowrap
 }
 
 .about-hero {
