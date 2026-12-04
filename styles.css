@@ -28,6 +28,7 @@
   --content-max: 1184px;
   --case-step-gap: 48px;
   --case-section-inner-gap: 32px;
+  --design-ref: 1440px;
 }
 
 *,
@@ -64,6 +65,7 @@ a {
   width: 100%;
   margin: 0 auto;
   padding-inline: var(--gutter);
+  max-width: var(--design-ref);
 }
 
 /* Header — Figma Header instance */
