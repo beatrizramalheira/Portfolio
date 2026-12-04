@@ -1247,18 +1247,19 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
     font-size: clamp(28px, 6vw, 36px);
   }
 
-  .site-nav {
-    flex-wrap: wrap;
-  }
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+}
 
-  .about-main__links {
-    flex-wrap: wrap;
-  }
-
-  .site-nav .links {
-    gap: 16px;
-    font-size: 14px;
-  }
+.site-nav .links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 14px;
+}
 
   .footer-inner {
     flex-direction: column;
