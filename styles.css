@@ -636,22 +636,16 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 /* About page — Figma 308:25039 */
 .about-page {
-   display: flex;
-  justify-content: space-between;
-  align-items: left;
-  gap: 24px;
-  width: 100%;
-  flex-wrap: nowrap;
+  padding-top: 0;  /* not a second top pad under the header */
+}
+
+.about-page > * {
+  max-width: var(--content-max);
+  margin-inline: auto;
 }
 
 .about-page__header {
-  padding-top: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: left;
-  gap: 24px;
-  width: 100%;
-  flex-wrap: nowrap
+padding-top: var(--section-gap)
 }
 
 .about-hero {
