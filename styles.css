@@ -638,7 +638,8 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 /* About page — Figma 308:25039 */
 .about-page {
-  padding-top: 0;  /* not a second top pad under the header */
+  padding-top: 64px;
+  padding-bottom: 64px;/* not a second top pad under the header */
 }
 
 .about-page > * {
