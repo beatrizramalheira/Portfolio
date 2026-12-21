@@ -25,6 +25,7 @@
   --stone-700: #4d4330;
   --stone-900: #332612;
   --bg: var(--stone-100);
+  --content-max: 1184px;
   --case-step-gap: 48px;
   --case-section-inner-gap: 32px;
   --max-width: none;
@@ -884,7 +885,7 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 .case-split {
   display: grid;
-  grid-template-columns: minmax(0, var(--text-col)) minmax(0, 456px);
+  grid-template-columns: minmax(0, var(--text-col)) minmax(0, 1fr);
   column-gap: var(--col-gap);
   row-gap: var(--section-gap);
   align-items: start;
