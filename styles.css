@@ -865,8 +865,8 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
   margin-top: 32px
 }
 
-.about-skills__row {
-  margin: 0;
+.about-skills__meta {
+  gap: 8px;
 }
 
 .about-language {
