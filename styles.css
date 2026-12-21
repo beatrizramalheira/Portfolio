@@ -899,10 +899,15 @@ html.js-home-motion .project-card.is-visible:nth-child(3) {
 
 .case-page .case-page__chips {
   margin-top: var(--section-gap);
+  margin-bottom: clamp(56px, 8vw, 96px);
 }
 
 .case-page__chips {
   max-width: var(--content-max);
+}
+
+.case-page__chips.project-meta {
+  gap: 0;
 }
 
 .case-split {
